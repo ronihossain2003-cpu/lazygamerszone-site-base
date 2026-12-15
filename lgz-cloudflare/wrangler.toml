@@ -10,7 +10,7 @@ run_worker_first = ["/api/*"]
 [[d1_databases]]
 binding = "DB"
 database_name = "lazygamerszone-db"
-database_id = "REPLACE_WITH_ID_FROM_d1_create"
+database_id = "fc989b9f-870f-4968-b238-8669d4b7ce2c"
 
 [vars]
 NOTIFY_MODE = "live"

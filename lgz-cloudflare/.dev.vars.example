@@ -1,0 +1,4 @@
+NOTIFY_MODE=dev
+USER_TOKEN_SECRET=test-user-secret-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+ADMIN_TOKEN_SECRET=test-admin-secret-bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+PAYMENT_WEBHOOK_SECRET=whsec
