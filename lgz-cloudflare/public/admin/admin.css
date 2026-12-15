@@ -1,0 +1,10 @@
+.grow{flex:1}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.stat strong{font-size:30px;color:var(--link)}
+.sm{min-height:36px;padding:0 12px;font-size:14px}
+.tag{display:inline-block;border-radius:12px;padding:0 10px;background:var(--msg);font-size:13px;font-weight:600}
+.tag.off{background:#FDE7EA;color:#8A1020}
+.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.form .wide{grid-column:1/-1}
+td .t{min-width:130px}
+@media print{.head,.nav,.btn,select,input{display:none}}
